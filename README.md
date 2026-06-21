@@ -101,6 +101,8 @@ git clone  https://github.com/challakishore-dev/social-media-sentiment-dashboard
 cd social-media-sentiment-dashboard
 2️⃣ Install Dependencies
 pip install -r requirements.txt
+3️⃣ Import Reviewed TweetClaw Exports
+python scripts/tweetclaw_to_social_comments_csv.py examples/tweetclaw-export.json data/raw/social_comments.csv
 ▶ Run Project
 Train Model
 python src/train.py
@@ -147,7 +149,11 @@ Positive
 Negative
 Neutral
 
-You can replace it with real Twitter, YouTube, or review datasets.
+You can replace it with reviewed Twitter, YouTube, or review datasets.
+For TweetClaw JSON, JSONL, or CSV exports, use
+`scripts/tweetclaw_to_social_comments_csv.py` to create the app's `text,label`
+CSV shape. Rows without text are skipped. Rows without sentiment keep an empty
+label unless you pass `--default-label neutral`, `positive`, or `negative`.
 
 # 🚀 Future Improvements
 Twitter API integration

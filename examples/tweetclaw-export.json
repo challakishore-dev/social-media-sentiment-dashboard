@@ -1,0 +1,17 @@
+[
+  {
+    "id": "post-001",
+    "text": "The product launch generated strong positive feedback.",
+    "sentiment": "positive"
+  },
+  {
+    "id": "post-002",
+    "tweetText": "The checkout flow still feels slow today.",
+    "sentiment": "negative"
+  },
+  {
+    "id": "post-003",
+    "full_text": "The update is scheduled for Friday.",
+    "sentiment": "neutral"
+  }
+]
